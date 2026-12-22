@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZeoBit Exchange | Crypto Marketplace</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d18;color:#fff;font-family:Arial,sans-serif}
+header{padding:18px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #253047}
+.logo{font-size:25px;font-weight:bold;color:#42d6a4}
+nav a{color:#c4cede;text-decoration:none;margin:0 10px;font-size:14px}
+button{background:#12a879;color:white;border:0;padding:12px 18px;border-radius:8px;font-weight:bold}
+main{max-width:1100px;margin:auto;padding:28px 5%}
+h1{font-size:34px;margin-bottom:8px}
+.muted{color:#9aa9bd;line-height:1.6}
+.notice{background:#17263a;border:1px solid #34445e;padding:12px;border-radius:9px;color:#cbd7e8;font-size:13px;margin:20px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:24px 0}
+.card{background:#111c2d;padding:18px;border:1px solid #263750;border-radius:12px}
+.price{font-size:22px;font-weight:bold;margin-top:12px}
+.green{color:#42d6a4}
+.red{color:#ff7777}
+.panel{background:#111c2d;border:1px solid #263750;border-radius:12px;padding:18px;margin:20px 0}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:14px 8px;border-bottom:1px solid #263750;font-size:14px}
+th{color:#9aa9bd}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+footer{text-align:center;padding:30px;color:#8290a5;border-top:1px solid #253047;font-size:13px}
+@media(max-width:600px){nav{display:none}h1{font-size:28px}td,th{font-size:12px;padding:12px 4px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ZeoBit Exchange</div>
+<nav>
+<a href="#markets">Markets</a>
+<a href="#trade">Trade</a>
+<a href="#p2p">P2P</a>
+</nav>
+<button onclick="alert('Account registration will be added in the next development stage.')">Get Started</button>
+</header>
+
+<main>
+<h1>Your gateway to digital assets.</h1>
+<p class="muted">Buy, sell and trade cryptocurrencies in one marketplace.</p>
+
+<div class="notice">
+<strong>Development preview:</strong> Prices and balances on this page are illustrative. No real orders, deposits, withdrawals or crypto transfers are taking place.
+</div>
+
+<h2>Market overview</h2>
+<div class="cards" id="markets">
+<div class="card">
+<div class="muted">Bitcoin · BTC</div>
+<div class="price">$67,450</div>
+<div class="green">+2.4%</div>
+</div>
+<div class="card">
+<div class="muted">Ethereum · ETH</div>
+<div class="price">$3,520</div>
+<div class="green">+1.8%</div>
+</div>
+<div class="card">
+<div class="muted">Solana · SOL</div>
+<div class="price">$145.20</div>
+<div class="red">-0.6%</div>
+</div>
+<div class="card">
+<div class="muted">USDT</div>
+<div class="price">$1.00</div>
+<div class="green">Stablecoin</div>
+</div>
+</div>
+
+<div class="panel" id="trade">
+<h2>Explore crypto markets</h2>
+<table>
+<thead><tr><th>Asset</th><th>Price</th><th>24h</th></tr></thead>
+<tbody>
+<tr><td>Bitcoin (BTC)</td><td>$67,450</td><td class="green">+2.4%</td></tr>
+<tr><td>Ethereum (ETH)</td><td>$3,520</td><td class="green">+1.8%</td></tr>
+<tr><td>Solana (SOL)</td><td>$145.20</td><td class="red">-0.6%</td></tr>
+<tr><td>Tether (USDT)</td><td>$1.00</td><td class="green">0.0%</td></tr>
+</tbody>
+</table>
+<div class="actions">
+<button onclick="alert('Spot trading interface is under development.')">Spot Trading</button>
+<button onclick="alert('P2P marketplace is under development.')">Explore P2P</button>
+</div>
+</div>
+
+<div class="panel" id="p2p">
+<h2>Peer-to-peer marketplace</h2>
+<p class="muted">A marketplace concept for customers to buy and sell crypto directly with one another, with secure payment and dispute-management features planned.</p>
+<button onclick="alert('P2P marketplace is coming in a future development stage.')">Explore P2P Marketplace</button>
+</div>
+
+<div class="panel">
+<h2>Security comes first</h2>
+<p class="muted">Our development roadmap includes secure accounts, identity verification, transaction monitoring, protected custody and withdrawal controls.</p>
+</div>
+</main>
+
+<footer>
+<strong>ZeoBit Exchange</strong><br><br>
+A digital asset marketplace in development.<br>
+© 2026 ZeoBit Exchange. All rights reserved.
+</footer>
+</body>
+</html>
