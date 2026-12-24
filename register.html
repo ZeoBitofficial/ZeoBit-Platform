@@ -64,17 +64,58 @@ Already have an account? <a href="login.html">Log in</a>
 </div>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-document.getElementById("registerForm").addEventListener("submit",function(e){
-e.preventDefault();
-const password=document.getElementById("password").value;
-const confirm=document.getElementById("confirm").value;
-if(password!==confirm){
-alert("Your passwords do not match.");
-return;
-}
-alert("Registration interface is ready. Secure account creation and verification will be connected next.");
+const SUPABASE_URL = "https://kpgntwzvozcfepcfjoug.supabase.co";
+const SUPABASE_KEY = "sb_publishable_Vyy_MGpSSymIpkm_Ctmppw_poJlJcpj";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+
+document.getElementById("registerForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  const fullname = document.getElementById("fullname").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const password = document.getElementById("password").value;
+  const confirm = document.getElementById("confirm").value;
+
+  if (password !== confirm) {
+    alert("Your passwords do not match.");
+    return;
+  }
+
+  try {
+    const { data, error } = await supabaseClient.auth.signUp({
+      email: email,
+      password: password,
+      options: {
+        data: {
+          full_name: fullname,
+          phone: phone
+        }
+      }
+    });
+
+    if (error) throw error;
+
+    if (data.session) {
+      alert("Welcome to ZeoBit! Your account has been created.");
+    } else {
+      alert("Registration successful! Please check your email to verify your account.");
+    }
+
+    this.reset();
+
+  } catch (error) {
+    alert("Registration failed: " + error.message);
+  }
 });
 </script>
+
 </body>
 </html>
